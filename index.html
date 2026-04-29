@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>SHARAD SONKAR — UI/UX Designer</title>
+      <meta name="description" content="Portfolio of Sharad Sonkar, Senior UI/UX Designer crafting bold digital experiences.">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Bebas+Neue&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="style.css">
+   </head>
+   <body>
+      <a href="#main-content" class="skip-link">Skip to main content</a>
+      <div id="cursor" aria-hidden="true"></div>
+      <div id="cursor-ring" aria-hidden="true"></div>
+      <div id="progress-bar" role="progressbar" aria-label="Page scroll progress" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+      
+      <div id="loader" role="status" aria-label="Loading portfolio">
+         <div class="ld-bg" aria-hidden="true"></div>
+         <div class="ld-pct" id="ld-pct" aria-live="polite">0</div>
+         <div class="ld-num" aria-hidden="true">SHARAD SONKAR</div>
+         <div class="ld-bar" id="ld-bar" aria-hidden="true"></div>
+         <div class="ld-tag" aria-hidden="true">© 2026 — Portfolio | Sharad Sonkar</div>
+      </div>
+      
+      <div class="noise" aria-hidden="true"></div>
+      
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      
+      <nav id="main-nav" role="navigation" aria-label="Main navigation">
+         <a href="#hero" class="nav-logo" aria-label="Sharad Sonkar – Home">SHARAD<span>.</span>SONKAR</a>
+         
+         <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+         </ul>
+
+         <div class="nav-controls">
+            <button id="theme-toggle" aria-label="Toggle Light/Dark Theme">
+               <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+               <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            </button>
+            
+            <a href="#contact" class="nav-cta hide-on-mobile" aria-label="Hire Sharad Sonkar">Hire Me</a>
+            
+            <button class="hamburger-btn" aria-label="Toggle menu" aria-expanded="false">
+               <span class="bar"></span>
+               <span class="bar"></span>
+               <span class="bar"></span>
+            </button>
+         </div>
+      </nav>
+
+      <main id="main-content">
+         <section id="hero" aria-labelledby="hero-title">
+            <div class="hero-content">
+               <div class="hero-tag" aria-label="Role">UI/UX SPECIALIST & LEAD</div>
+               <h1 id="hero-title" class="hero-title">
+                  <span class="line"><span id="line1">Hi, I’m Sharad</span></span>
+                  <span class="line"><span id="line3" class="accent-word">Sonkar</span></span>
+               </h1>
+               <div class="hero-subtitle">
+                  <p class="hero-desc">A UX/UI Designer Passionate About Crafting Digital Experiences ✨</p>
+                  <div class="hero-scroll" aria-label="Scroll to explore">
+                     <div class="scroll-line" aria-hidden="true"></div>
+                     Scroll to explore
+                  </div>
+               </div>
+            </div>
+            <div class="anime_image">
+               <img src="sharad.svg" alt="sharad_image">
+            </div>
+         </section>
+
+         <div class="marquee-wrapper" aria-hidden="true">
+            <div class="marquee-track">
+               <div class="marquee-item"><span class="dot"></span>UX Strategy</div>
+               <div class="marquee-item"><span class="dot"></span>UX RESEARCH</div>
+               <div class="marquee-item"><span class="dot"></span>Service Design & System Mapping</div>
+               <div class="marquee-item"><span class="dot"></span>Rapid experimentation frameworks</div>
+               <div class="marquee-item"><span class="dot"></span>Usability Testing</div>
+               <div class="marquee-item"><span class="dot"></span>AI Product Strategy</div>
+               <div class="marquee-item"><span class="dot"></span>Engineering collaboration depth</div>
+               <div class="marquee-item"><span class="dot"></span>Cross-platform ecosystem thinking</div>
+               <div class="marquee-item"><span class="dot"></span>Narrative-driven product storytelling</div>
+               <div class="marquee-item"><span class="dot"></span>Behavioral psychology & decision science</div>
+               <div class="marquee-item"><span class="dot"></span>Advanced data UX</div>
+               <div class="marquee-item"><span class="dot"></span>UX Strategy</div>
+               <div class="marquee-item"><span class="dot"></span>UX RESEARCH</div>
+               <div class="marquee-item"><span class="dot"></span>Service Design & System Mapping</div>
+               <div class="marquee-item"><span class="dot"></span>Rapid experimentation frameworks</div>
+               <div class="marquee-item"><span class="dot"></span>Usability Testing</div>
+               <div class="marquee-item"><span class="dot"></span>AI Product Strategy</div>
+               <div class="marquee-item"><span class="dot"></span>Engineering collaboration depth</div>
+               <div class="marquee-item"><span class="dot"></span>Cross-platform ecosystem thinking</div>
+               <div class="marquee-item"><span class="dot"></span>Narrative-driven product storytelling</div>
+               <div class="marquee-item"><span class="dot"></span>Behavioral psychology & decision science</div>
+               <div class="marquee-item"><span class="dot"></span>Advanced data UX</div>
+            </div>
+         </div>
+
+         <section id="about" aria-labelledby="about-heading">
+            <div class="about-left section-reveal">
+               <div class="about-number" aria-hidden="true">01</div>
+               <div class="about-img-frame">
+                  <div class="img-placeholder">
+                     <div class="img-grid" aria-hidden="true"></div>
+                     <span style="position:relative;z-index:1" aria-hidden="true">SS</span>
+                  </div>
+                  <div class="about-corner tl" aria-hidden="true"></div>
+                  <div class="about-corner tr" aria-hidden="true"></div>
+                  <div class="about-corner bl" aria-hidden="true"></div>
+                  <div class="about-corner br" aria-hidden="true"></div>
+                  <div class="about-badge" aria-label="Available for work">Available<br>for work</div>
+               </div>
+            </div>
+            <div class="about-right section-reveal">
+               <div class="section-label">About Me</div>
+               <h2 id="about-heading" class="about-heading">Designer by craft, Thinker by <span>nature</span></h2>
+               <p class="about-body"><strong>Designer. Maker. Problem-solver.</strong> With <strong>10+ years of experience</strong>, I bridge creative vision with technical execution shaping <strong>brands, products, and digital experiences </strong> that move, breathe, and convert. I've led design for startups, agencies, and Enterprise. My work sits at the intersection of systematic design thinking and expressive aesthetics where usability meets beauty.</p>
+               <a href="#work" class="nav-cta">My Skills</a>
+               <a href="" class="nav-cta btn-secondary">Download CV</a>
+            </div>
+         </section>
+
+         <section id="work" aria-labelledby="work-heading">
+            <div class="work-header section-reveal">
+               <div>
+                  <div class="section-label">Portfolio Projects</div>
+                  <h2 id="work-heading" class="about-heading">FEATURED <span>PROJECTS</span></h2>
+               </div>
+               <div class="work-count" aria-label="4 projects">04 Projects</div>
+            </div>
+            <div class="projects-list" role="list">
+               <div class="project-item" role="listitem" aria-label="NeoVault project">
+                  <span class="project-num" aria-hidden="true">01</span>
+                  <div class="project-info">
+                     <div class="project-name">NEOVAULT</div>
+                     <div class="project-tags">
+                        <span class="project-tag">Banking App</span>
+                        <span class="project-tag">iOS</span>
+                        <span class="project-tag">Design System</span>
+                     </div>
+                  </div>
+                  <span class="project-year">2024</span>
+                  <div class="project-thumb" aria-hidden="true">
+                     <div class="thumb-inner thumb-1"><span style="position:relative;z-index:1">⬡</span></div>
+                  </div>
+               </div>
+               <div class="project-item" role="listitem" aria-label="Luminary project">
+                  <span class="project-num" aria-hidden="true">02</span>
+                  <div class="project-info">
+                     <div class="project-name">LUMINARY</div>
+                     <div class="project-tags">
+                        <span class="project-tag">SaaS Platform</span>
+                        <span class="project-tag">Web</span>
+                        <span class="project-tag">Dashboard</span>
+                     </div>
+                  </div>
+                  <span class="project-year">2024</span>
+                  <div class="project-thumb" aria-hidden="true">
+                     <div class="thumb-inner thumb-2"><span style="position:relative;z-index:1">◈</span></div>
+                  </div>
+               </div>
+               <div class="project-item" role="listitem" aria-label="Verdant project">
+                  <span class="project-num" aria-hidden="true">03</span>
+                  <div class="project-info">
+                     <div class="project-name">VERDANT</div>
+                     <div class="project-tags">
+                        <span class="project-tag">E-Commerce</span>
+                        <span class="project-tag">Shopify</span>
+                        <span class="project-tag">Branding</span>
+                     </div>
+                  </div>
+                  <span class="project-year">2023</span>
+                  <div class="project-thumb" aria-hidden="true">
+                     <div class="thumb-inner thumb-3"><span style="position:relative;z-index:1">✦</span></div>
+                  </div>
+               </div>
+               <div class="project-item" role="listitem" aria-label="Auric project">
+                  <span class="project-num" aria-hidden="true">04</span>
+                  <div class="project-info">
+                     <div class="project-name">AURIC</div>
+                     <div class="project-tags">
+                        <span class="project-tag">Fintech</span>
+                        <span class="project-tag">Web App</span>
+                        <span class="project-tag">Motion</span>
+                     </div>
+                  </div>
+                  <span class="project-year">2023</span>
+                  <div class="project-thumb" aria-hidden="true">
+                     <div class="thumb-inner thumb-4"><span style="position:relative;z-index:1">◉</span></div>
+                  </div>
+               </div>
+            </div>
+         </section>
+         
+         <section id="services" class="stacked-services-section" aria-label="What I do best">
+            <div class="stacked-layout">
+               <div class="stacked-left">
+                  <div class="section-label"> Services, Skills, Abilities</div>
+                  <h2 class="about-heading">WHAT I DO <br><span>BEST</span></h2>
+                  <p class="stacked-desc">I lead <strong>brands, teams, and projects creating design, web, and marketing solutions</strong> that help <strong>businesses grow and make a real impact.</strong></p>
+                  <a href="#process" class="nav-cta" title="See My Projects">My Process</a>
+               </div>
+
+               <div class="stacked-right" id="stacked-cards-container">
+                  
+                  <div class="stacked-card" data-tilt>
+                     <div class="sc-header">
+                        <span class="sc-number">01</span>
+                        <h3 class="sc-title">Product Design</h3>
+                     </div>
+                     <p class="sc-desc">I build ideas from concept to GTM and scale them into real products. I focus on scope, flows, and aligning features with what users actually need.</p>
+                     <div class="sc-tags">User Research · MVP Design · Pitch Decks · Brand Identity · Product Positioning · Marketing Collateral · Investor Presentations</div>
+                  </div>
+
+                  <div class="stacked-card" data-tilt>
+                     <div class="sc-header">
+                        <span class="sc-number">02</span>
+                        <h3 class="sc-title">User Experience (UX)</h3>
+                     </div>
+                     <p class="sc-desc">I research, plan, & design seamless experiences that solve real user problems & drive business impact.</p>
+                     <div class="sc-tags">User Research & Interviews · Personas & Journey Mapping · Information Architecture · Wireframes & User Flows · Usability Testing · Heuristic Evolution · A/B Testing & Iteration</div>
+                  </div>
+
+                  <div class="stacked-card" data-tilt>
+                     <div class="sc-header">
+                        <span class="sc-number">03</span>
+                        <h3 class="sc-title">User Interface Design (UID)</h3>
+                     </div>
+                     <p class="sc-desc">I create clean, consistent & accessible interfaces that are visually engaging & easy to use.</p>
+                     <div class="sc-tags">Visual Design · Interaction Design · Responsive Design · Design Systems in Figma · Iconography & Illustrations · Motion & Micro-interactions · Accessibility (WCAG 2.2)</div>
+                  </div>
+
+                  <div class="stacked-card" data-tilt>
+                     <div class="sc-header">
+                        <span class="sc-number">04</span>
+                        <h3 class="sc-title">Design system & Frontend</h3>
+                     </div>
+                     <p class="sc-desc">I build scalable design systems & collaborate closely with developers to ensure pixel-perfect, high-quality implementation.</p>
+                     <div class="sc-tags">Design Systems Architecture · Component Libraries & Design Tokens · Documentation & Guidelines · HTML,CSS, Javascripts (Basic) · Developer Handoff & Design QA · Version Control</div>
+                  </div>
+                  
+                  <div class="stacked-card" data-tilt>
+                     <div class="sc-header">
+                        <span class="sc-number">05</span>
+                        <h3 class="sc-title">Leadership & Strategy</h3>
+                     </div>
+                     <p class="sc-desc">I lead design initiatives, mentor teams, & align design strategy with business goals to create measurable impact.</p>
+                     <div class="sc-tags">UX Strategy & Roadmapping · Cross-functional Collaboration · Stakeholder Management · Team Mentoring & Growth · Design & Workflow Optimisation · Data-driven Decision Making · Problem Solving & Critical Thinking</div>
+                  </div>
+               </div>
+            </div>
+         </section>
+
+         <section id="process" aria-labelledby="process-heading">
+            <div class="process-header section-reveal">
+               <div class="section-label">My Process</div>
+               <h2 id="process-heading" class="about-heading">HOW I <span>WORK</span></h2>
+            </div>
+            <div class="process-steps">
+               <div class="process-step section-reveal">
+                  <span class="step-num" aria-hidden="true">01</span>
+                  <h3 class="step-title">DISCOVER</h3>
+                  <p class="step-desc">Deep research into the world, business, and context. I connect dots, ask why a lot. Context is everything before a pixel is placed.</p>
+               </div>
+               <div class="process-step section-reveal">
+                  <span class="step-num" aria-hidden="true">02</span>
+                  <h3 class="step-title">DEFINE</h3>
+                  <p class="step-desc">Synthesizing insights into clear problem statements, user stories, and success metrics that every team member can align to.</p>
+               </div>
+               <div class="process-step section-reveal">
+                  <span class="step-num" aria-hidden="true">03</span>
+                  <h3 class="step-title">DESIGN</h3>
+                  <p class="step-desc">Where precision meets creativity. High fidelity, high conviction. I care about every micro-decision, every spacing choice.</p>
+               </div>
+               <div class="process-step section-reveal">
+                  <span class="step-num" aria-hidden="true">04</span>
+                  <h3 class="step-title">DELIVER</h3>
+                  <p class="step-desc">Dev-ready handoffs with documentation and support. I stay through until the product actually ships and succeeds.</p>
+               </div>
+            </div>
+         </section>
+         
+         <section id="testimonials" aria-labelledby="test-title">
+            <div class="testimonials-header">
+               <div class="section-label">Community · Testimonials</div>
+               <h2 id="test-title" class="about-heading">WHAT PEOPLE <span>SAY</span></h2>
+            </div>
+            <div class="testimonials-rows" id="test-rows" aria-label="Client testimonials">
+               </div>
+         </section>
+         
+         <section id="stats" aria-label="Key statistics">
+            <div class="stat-item section-reveal">
+               <div class="section-label">My Philosophy</div>
+               <h2 id="stats-heading" class="about-heading">bold thinking, precise execution, zero <span>compromise</span></h2>
+            </div>
+         </section>
+         
+         <section id="contact" aria-labelledby="contact-heading">
+            <div class="contact-glow" aria-hidden="true"></div>
+            <div class="section-label">Let's build something great</div>
+            <h2 id="contact-heading" class="about-heading">LET'S MAKE <span>Impact</span></h2>
+            <div class="cta_btn_set">
+               <a href="" class="nav-cta btn-secondary"><span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M21 4.5H3C2.80109 4.5 2.61032 4.57902 2.46967 4.71967C2.32902 4.86032 2.25 5.05109 2.25 5.25V18C2.25 18.3978 2.40804 18.7794 2.68934 19.0607C2.97064 19.342 3.35218 19.5 3.75 19.5H20.25C20.6478 19.5 21.0294 19.342 21.3107 19.0607C21.592 18.7794 21.75 18.3978 21.75 18V5.25C21.75 5.05109 21.671 4.86032 21.5303 4.71967C21.3897 4.57902 21.1989 4.5 21 4.5ZM19.0716 6L12 12.4828L4.92844 6H19.0716ZM20.25 18H3.75V6.95531L11.4928 14.0531C11.6312 14.1801 11.8122 14.2506 12 14.2506C12.1878 14.2506 12.3688 14.1801 12.5072 14.0531L20.25 6.95531V18Z" fill="#1F1F1F"/>
+                  </svg></span>Send Email</a>
+                                 <a href="" class="nav-cta btn-secondary"><span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M15 7.5C15 7.30109 15.079 7.11032 15.2197 6.96967C15.3603 6.82902 15.5511 6.75 15.75 6.75H21.75C21.9489 6.75 22.1397 6.82902 22.2803 6.96967C22.421 7.11032 22.5 7.30109 22.5 7.5C22.5 7.69891 22.421 7.88968 22.2803 8.03033C22.1397 8.17098 21.9489 8.25 21.75 8.25H15.75C15.5511 8.25 15.3603 8.17098 15.2197 8.03033C15.079 7.88968 15 7.69891 15 7.5ZM12.75 14.8125C12.75 15.8568 12.3352 16.8583 11.5967 17.5967C10.8583 18.3352 9.85679 18.75 8.8125 18.75H3C2.80109 18.75 2.61032 18.671 2.46967 18.5303C2.32902 18.3897 2.25 18.1989 2.25 18V6C2.25 5.80109 2.32902 5.61032 2.46967 5.46967C2.61032 5.32902 2.80109 5.25 3 5.25H8.4375C9.15482 5.25076 9.8552 5.46805 10.447 5.87344C11.0388 6.27882 11.4944 6.85341 11.7543 7.52201C12.0141 8.19062 12.0661 8.92209 11.9033 9.62071C11.7406 10.3193 11.3707 10.9525 10.8422 11.4375C11.4243 11.7877 11.9059 12.2825 12.2403 12.8739C12.5746 13.4653 12.7502 14.1332 12.75 14.8125ZM3.75 10.875H8.4375C8.98451 10.875 9.50911 10.6577 9.89591 10.2709C10.2827 9.88411 10.5 9.35951 10.5 8.8125C10.5 8.26549 10.2827 7.74089 9.89591 7.35409C9.50911 6.9673 8.98451 6.75 8.4375 6.75H3.75V10.875ZM11.25 14.8125C11.25 14.4924 11.187 14.1754 11.0645 13.8797C10.942 13.584 10.7624 13.3153 10.5361 13.0889C10.3097 12.8626 10.041 12.683 9.74529 12.5605C9.44956 12.438 9.1326 12.375 8.8125 12.375H3.75V17.25H8.8125C9.1326 17.25 9.44956 17.187 9.74529 17.0645C10.041 16.942 10.3097 16.7624 10.5361 16.5361C10.7624 16.3097 10.942 16.041 11.0645 15.7453C11.187 15.4496 11.25 15.1326 11.25 14.8125ZM23.25 14.25C23.25 14.4489 23.171 14.6397 23.0303 14.7803C22.8897 14.921 22.6989 15 22.5 15H15.8438C15.9849 15.5473 16.2778 16.0435 16.6887 16.4316C17.0996 16.8196 17.6118 17.0838 18.1662 17.1935C18.7206 17.3032 19.2948 17.2541 19.8225 17.0518C20.3502 16.8495 20.8101 16.5022 21.1491 16.05C21.2082 15.9712 21.2823 15.9048 21.3671 15.8547C21.4519 15.8045 21.5458 15.7716 21.6433 15.7577C21.7409 15.7438 21.8402 15.7493 21.9356 15.7738C22.0311 15.7983 22.1207 15.8413 22.1995 15.9005C22.2783 15.9596 22.3447 16.0337 22.3949 16.1185C22.445 16.2033 22.478 16.2972 22.4919 16.3947C22.5057 16.4923 22.5003 16.5916 22.4758 16.687C22.4513 16.7825 22.4082 16.8721 22.3491 16.9509C21.7077 17.8055 20.7832 18.404 19.7409 18.6392C18.6987 18.8745 17.6067 18.7313 16.6604 18.2351C15.7141 17.739 14.9752 16.9223 14.576 15.9312C14.1767 14.9401 14.1431 13.8393 14.4812 12.8258C14.8193 11.8122 15.507 10.952 16.4213 10.3991C17.3356 9.84616 18.4168 9.6366 19.4714 9.80789C20.5261 9.97919 21.4854 10.5202 22.1777 11.334C22.87 12.1479 23.2501 13.1815 23.25 14.25ZM21.6562 13.5C21.491 12.8547 21.1157 12.2827 20.5895 11.8743C20.0633 11.4658 19.4161 11.2441 18.75 11.2441C18.0839 11.2441 17.4367 11.4658 16.9105 11.8743C16.3843 12.2827 16.009 12.8547 15.8438 13.5H21.6562Z" fill="#1F1F1F"/>
+                  </svg></span>Behance</a>
+                                 <a href="" class="nav-cta btn-secondary"><span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M20.25 2.25H3.75C3.35218 2.25 2.97064 2.40804 2.68934 2.68934C2.40804 2.97064 2.25 3.35218 2.25 3.75V20.25C2.25 20.6478 2.40804 21.0294 2.68934 21.3107C2.97064 21.592 3.35218 21.75 3.75 21.75H20.25C20.6478 21.75 21.0294 21.592 21.3107 21.3107C21.592 21.0294 21.75 20.6478 21.75 20.25V3.75C21.75 3.35218 21.592 2.97064 21.3107 2.68934C21.0294 2.40804 20.6478 2.25 20.25 2.25ZM20.25 20.25H3.75V3.75H20.25V20.25ZM9 10.5V16.5C9 16.6989 8.92098 16.8897 8.78033 17.0303C8.63968 17.171 8.44891 17.25 8.25 17.25C8.05109 17.25 7.86032 17.171 7.71967 17.0303C7.57902 16.8897 7.5 16.6989 7.5 16.5V10.5C7.5 10.3011 7.57902 10.1103 7.71967 9.96967C7.86032 9.82902 8.05109 9.75 8.25 9.75C8.44891 9.75 8.63968 9.82902 8.78033 9.96967C8.92098 10.1103 9 10.3011 9 10.5ZM17.25 13.125V16.5C17.25 16.6989 17.171 16.8897 17.0303 17.0303C16.8897 17.171 16.6989 17.25 16.5 17.25C16.3011 17.25 16.1103 17.171 15.9697 17.0303C15.829 16.8897 15.75 16.6989 15.75 16.5V13.125C15.75 12.6277 15.5525 12.1508 15.2008 11.7992C14.8492 11.4475 14.3723 11.25 13.875 11.25C13.3777 11.25 12.9008 11.4475 12.5492 11.7992C12.1975 12.1508 12 12.6277 12 13.125V16.5C12 16.6989 11.921 16.8897 11.7803 17.0303C11.6397 17.171 11.4489 17.25 11.25 17.25C11.0511 17.25 10.8603 17.171 10.7197 17.0303C10.579 16.8897 10.5 16.6989 10.5 16.5V10.5C10.5009 10.3163 10.5693 10.1393 10.692 10.0026C10.8148 9.86596 10.9834 9.7791 11.166 9.75852C11.3485 9.73794 11.5323 9.78508 11.6824 9.89099C11.8325 9.99691 11.9385 10.1542 11.9803 10.3331C12.4877 9.98894 13.0792 9.78947 13.6914 9.75611C14.3036 9.72276 14.9133 9.85679 15.455 10.1438C15.9968 10.4308 16.4501 10.86 16.7664 11.3852C17.0826 11.9105 17.2498 12.5119 17.25 13.125ZM9.375 7.875C9.375 8.0975 9.30902 8.31501 9.1854 8.50002C9.06179 8.68502 8.88609 8.82922 8.68052 8.91436C8.47495 8.99951 8.24875 9.02179 8.03052 8.97838C7.81229 8.93498 7.61184 8.82783 7.4545 8.6705C7.29717 8.51316 7.19002 8.31271 7.14662 8.09448C7.10321 7.87625 7.12549 7.65005 7.21064 7.44448C7.29578 7.23891 7.43998 7.06321 7.62498 6.9396C7.80999 6.81598 8.0275 6.75 8.25 6.75C8.54837 6.75 8.83452 6.86853 9.0455 7.0795C9.25647 7.29048 9.375 7.57663 9.375 7.875Z" fill="#1F1F1F"/>
+                  </svg></span>Linkedin</a>
+            </div>
+            <div class="contact-btns section-reveal"></div>
+            <a href="mailto:hello@sharad.design" class="contact-email section-reveal">hello@sharad.design</a>
+         </section>
+      </main>
+      
+      <footer>
+         <div class="ft-left">© 2026 Sharad Sonkar — All rights reserved</div>
+      </footer>
+      
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+      
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+      
+      <script src="script.js"></script>
+   </body>
+</html>
